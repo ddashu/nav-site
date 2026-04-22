@@ -372,7 +372,7 @@ const iconMap: Record<string, string> = {
 
 ## 📝 更新日志
 
-### v1.0.0 (2025-01-XX)
+### v1.0.0 (2026-04-22)
 - ✨ 初始版本发布
 - 🎨 深色/浅色双主题
 - 🐱👧 互动宠物系统
@@ -383,15 +383,14 @@ const iconMap: Record<string, string> = {
 
 ## 📄 许可证
 
-[MIT](LICENSE) License © 2025
+[MIT](LICENSE) License © 2026 Hugo
 
 ---
 
 <p align="center">
-  Made with ❤️ and ✨
+  Made with Hugo
 </p>
 
-<p align="center">
-  <b>Made by Hugo</b><br>
+<p align="center"> 
   有任何开发需求可以联系微信: yework2016
 </p>
